@@ -47,17 +47,22 @@
 <table>
 <tr>
 <td width="180"><strong>👤 Who Am I</strong></td>
-<td>Chandru M</td>
+<td>Chandru M (Chandru Mohan)</td>
+</tr>
+
+<tr>
+<td><strong>🌐 Portfolio</strong></td>
+<td><a href="https://chandrum.vercel.app/" target="_blank">https://chandrum.vercel.app/</a></td>
 </tr>
 
 <tr>
 <td><strong>💼 Role</strong></td>
-<td>Backend Developer / Full Stack Developer</td>
+<td>Full-Stack, MERN & AI Software Engineer</td>
 </tr>
 
 <tr>
 <td><strong>⚡ Tech Stack</strong></td>
-<td>React → Spring Boot → MySQL</td>
+<td>React • Spring Boot • Python (FastAPI) • MERN • MySQL / PostgreSQL</td>
 </tr>
 
 <tr>
@@ -72,7 +77,7 @@
 
 <tr>
 <td><strong>🎯 Focus</strong></td>
-<td>Backend Systems • REST APIs • Scalable Full-Stack Applications</td>
+<td>Backend Systems • REST APIs • Scalable Full-Stack & AI Applications</td>
 </tr>
 
 <tr>
@@ -83,9 +88,9 @@
 
 <br>
 
-- 🛠️ Full stack developer with hands-on, production-style experience across the **React → Spring Boot → MySQL** pipeline.
+- 🛠️ Full stack developer with hands-on, production-style experience across **React → Spring Boot → MySQL / PostgreSQL**, **MERN**, and **Python / FastAPI** pipelines—see live projects at [chandrum.vercel.app](https://chandrum.vercel.app/).
 - 🧩 Strong foundation in **Data Structures & Algorithms**, applying efficient problem-solving and clean coding practices.
-- 🚀 Passionate about building end-to-end software—from **REST API design** and **database schema** to **responsive UI development**.
+- 🚀 Passionate about building end-to-end software—from **REST API design** and **database schema** to **responsive UI development** and **applied AI / RAG workflows**.
 - 📐 Currently strengthening skills in **System Design**, **Docker**, **Microservices**, and scalable backend architecture.
 - 🎯 Actively seeking opportunities as a **Backend Engineer**, **Full Stack Developer**, or **Software Engineer Intern / New Graduate**.
 
