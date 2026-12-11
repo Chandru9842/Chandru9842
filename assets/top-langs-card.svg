@@ -4,7 +4,7 @@
     viewBox="0 0 495 220"
     xmlns="http://www.w3.org/2000/svg"
     role="img"
-    aria-label="Chandru9842's most used languages: TypeScript 80.3%, JavaScript 9.1%, Python 4.0%, Java 3.6%, CSS 1.5%">
+    aria-label="Chandru9842's most used languages: TypeScript 80.2%, JavaScript 9.1%, Python 3.9%, Java 3.6%, CSS 1.6%">
 
   <title>Most Used Languages — Chandru9842</title>
 
@@ -53,7 +53,7 @@
         font-size="11"
         fill="#94A3B8"
         text-anchor="end">
-        80.3%
+        80.2%
       </text>
 
       <rect
@@ -67,7 +67,7 @@
       <rect
         x="0"
         y="16"
-        width="358.94945652682014"
+        width="358.4336840330474"
         height="7"
         rx="3.5"
         fill="#3178c6"/>
@@ -112,7 +112,7 @@
       <rect
         x="0"
         y="16"
-        width="40.8970058507638"
+        width="40.807398161607786"
         height="7"
         rx="3.5"
         fill="#f1e05a"/>
@@ -143,7 +143,7 @@
         font-size="11"
         fill="#94A3B8"
         text-anchor="end">
-        4.0%
+        3.9%
       </text>
 
       <rect
@@ -157,7 +157,7 @@
       <rect
         x="0"
         y="16"
-        width="17.65764115569292"
+        width="17.618952249573937"
         height="7"
         rx="3.5"
         fill="#3572A5"/>
@@ -202,7 +202,7 @@
       <rect
         x="0"
         y="16"
-        width="16.13797477076689"
+        width="16.10261554099483"
         height="7"
         rx="3.5"
         fill="#b07219"/>
@@ -233,7 +233,7 @@
         font-size="11"
         fill="#94A3B8"
         text-anchor="end">
-        1.5%
+        1.6%
       </text>
 
       <rect
@@ -247,7 +247,7 @@
       <rect
         x="0"
         y="16"
-        width="6.6355067989981995"
+        width="7.05118448392737"
         height="7"
         rx="3.5"
         fill="#663399"/>
