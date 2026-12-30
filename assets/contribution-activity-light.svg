@@ -31,7 +31,7 @@
     <!-- Stat Pill 1: Total Year -->
     <g transform="translate(520, 2)">
       <rect width="140" height="26" rx="6" fill="rgba(2, 132, 199, 0.08)" stroke="#0284C7" stroke-width="0.8"/>
-      <text x="70" y="17" class="font-mono" font-size="11px" font-weight="700" fill="#0284C7" text-anchor="middle">YEAR: 2254 COMMITS</text>
+      <text x="70" y="17" class="font-mono" font-size="11px" font-weight="700" fill="#0284C7" text-anchor="middle">YEAR: 2280 COMMITS</text>
     </g>
 
     <!-- Stat Pill 2: Status -->
